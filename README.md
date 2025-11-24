@@ -2,9 +2,9 @@
 
 ## For Multimedia Atelier: CSAS.cz, jrd.cz, Brumik.cz
 
-<img src="images/csas.jpg" height="120">
-<img src="images/jrd.jpg" height="120">
-<img src="images/brumik.jpg" height="120">
+![csas](images/csas.jpg)
+![jrd](images/jrd.jpg)
+![brumik](images/brumik.jpg)
 
 ## Harnessbike
 
@@ -23,5 +23,5 @@
 
 ## For amadeo.cz
 
-- www.dopravniinfo.cz - Ředitelství silnic a dálnic ČR
+- Ředitelství silnic a dálnic ČR - dopravniinfo.cz
 - REICO investiční společnost České spořitelny, a.s.
